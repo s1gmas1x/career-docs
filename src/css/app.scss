@@ -1,0 +1,205 @@
+body {
+  background: #f3f1eb;
+  color: #1f2528;
+}
+
+.app-header {
+  background: #fbfaf7;
+  border-bottom: 1px solid #d9d5cb;
+  color: #1f2528;
+}
+
+.toolbar {
+  min-height: 56px;
+  padding: 0 24px;
+}
+
+.brand {
+  align-items: center;
+  display: flex;
+  font-size: 1rem;
+  font-weight: 700;
+  gap: 10px;
+}
+
+.brand-mark {
+  align-items: center;
+  background: #1f6f68;
+  border-radius: 6px;
+  color: #ffffff;
+  display: inline-flex;
+  font-size: 0.8rem;
+  height: 30px;
+  justify-content: center;
+  width: 34px;
+}
+
+.page-shell {
+  min-height: calc(100vh - 56px);
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(320px, 44%) minmax(360px, 1fr);
+  min-height: calc(100vh - 56px);
+}
+
+.editor-pane,
+.preview-pane {
+  min-width: 0;
+  padding: 20px;
+}
+
+.editor-pane {
+  background: #fbfaf7;
+  border-right: 1px solid #d9d5cb;
+}
+
+.control-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 16px;
+}
+
+.source-note-control {
+  grid-column: 1 / -1;
+}
+
+.markdown-editor {
+  height: calc(100vh - 210px);
+}
+
+.markdown-editor .q-field__control {
+  height: 100%;
+}
+
+.markdown-editor textarea {
+  font-family:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New',
+    monospace;
+  line-height: 1.55;
+  min-height: 100%;
+  resize: none;
+}
+
+.preview-pane {
+  background: #ebe7de;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 14px;
+}
+
+.preview-toolbar {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+}
+
+.toolbar-title {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.toolbar-status {
+  color: #5f665f;
+  font-size: 0.82rem;
+  min-height: 20px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: min(52vw, 560px);
+}
+
+.toolbar-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.preview-stage {
+  align-items: flex-start;
+  background: #d9d4c9;
+  border: 1px solid #d2cec3;
+  display: flex;
+  justify-content: center;
+  min-height: 580px;
+  overflow: auto;
+  padding: 16px;
+}
+
+.preview-page-shell {
+  flex: 0 0 auto;
+  position: relative;
+}
+
+.preview-frame {
+  background: #ffffff;
+  border: 0;
+  box-shadow: 0 14px 34px rgba(31, 37, 40, 0.16);
+  display: block;
+  left: 0;
+  position: absolute;
+  top: 0;
+  transform-origin: top left;
+}
+
+.preview-empty,
+.preview-error {
+  align-items: center;
+  background: #fbfaf7;
+  border: 1px solid #d2cec3;
+  display: flex;
+  justify-content: center;
+  min-height: 580px;
+  padding: 24px;
+}
+
+.preview-error {
+  align-items: flex-start;
+  color: #a33b35;
+  font-weight: 600;
+}
+
+@media (max-width: 980px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .editor-pane {
+    border-right: 0;
+    border-bottom: 1px solid #d9d5cb;
+  }
+
+  .markdown-editor {
+    height: 420px;
+  }
+
+  .preview-stage,
+  .preview-empty,
+  .preview-error {
+    min-height: 520px;
+  }
+}
+
+@media (max-width: 620px) {
+  .toolbar,
+  .editor-pane,
+  .preview-pane {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .control-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .preview-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .toolbar-status {
+    max-width: calc(100vw - 28px);
+  }
+}
