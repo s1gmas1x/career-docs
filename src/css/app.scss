@@ -133,6 +133,31 @@ body {
   position: relative;
 }
 
+.preview-page-break {
+  align-items: center;
+  border-top: 2px dashed #8f8778;
+  color: #4f554f;
+  display: flex;
+  font-size: 0.72rem;
+  font-weight: 700;
+  gap: 10px;
+  left: 0;
+  letter-spacing: 0;
+  pointer-events: none;
+  position: absolute;
+  right: 0;
+  transform: translateY(-1px);
+  z-index: 2;
+}
+
+.preview-page-break span {
+  background: #d9d4c9;
+  border: 1px solid #bfb8aa;
+  border-radius: 4px;
+  margin-left: 10px;
+  padding: 2px 6px;
+}
+
 .preview-frame {
   background: #ffffff;
   border: 0;
